@@ -10,7 +10,7 @@ public class Main extends Application {
 
     @Override
     public void start(Stage primaryStage) throws Exception{
-        Parent root = FXMLLoader.load(getClass().getResource("Login.fxml"));
+        Parent root = FXMLLoader.load(getClass().getResource("signup.fxml"));
         primaryStage.setTitle("Discount App");
         primaryStage.setScene(new Scene(root, 420, 600));
         primaryStage.show();
@@ -19,5 +19,9 @@ public class Main extends Application {
 
     public static void main(String[] args) {
         launch(args);
+
     }
+
+
+
 }

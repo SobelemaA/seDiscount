@@ -1,17 +1,15 @@
 package sample;
 
-import java.util.*;
+import java.util.List;
 
 public class Establishment {
-    private ArrayList<Deal> deals;
+    private List<Deal> deals;
     private String name;
     private String description;
     private boolean verified;
 
-    public Establishment(String name,String description) {
+    public Establishment(String name) {
         this.name = name;
-        this.description = description;
-        this.deals = new ArrayList<Deal>();
     }
 
     public void updateDealSummary(String summary, Deal deal){
@@ -29,18 +27,16 @@ public class Establishment {
     public void removeDeal(Deal deal){
         deals.remove(deal);
     }
-    public Deal searchDeal(String name)  {
-        for (Deal deal : deals) {
-            if (deal.getName().equals(name)) {
+    public Deal searchDeal(String name){
+        for(Deal deal : deals){
+            if(deal.getName().equals(name)){
                 return deal;
             }
         }
-        throw new ItemNotFoundException();
+        throw new UnsupportedOperationException();
     }
 
     public String getName() {
         return name;
     }
-
-    public ArrayList<Deal> getDeals() { return deals; }
 }
